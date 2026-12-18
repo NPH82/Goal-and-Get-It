@@ -17,16 +17,17 @@
   },
   "homepage": "https://github.com/NPH82/Project-2#readme",
   "dependencies": {
-    "body-parser": "^1.18.2",
-    "chai": "^4.1.2",
-    "cookie-parser": "^1.4.3",
-    "express": "^4.16.1",
-    "firebase-admin": "^5.4.2",
-    "method-override": "^2.3.10",
-    "mocha": "^4.0.0",
-    "mysql": "^2.14.1",
-    "mysql2": "^1.4.2",
-    "path": "^0.12.7",
-    "sequelize": "^4.13.5"
+    "body-parser": "^1.20.9",
+    "cookie-parser": "^1.4.7",
+    "express": "^4.22.3",
+    "firebase-admin": "^14.7.0",
+    "mysql2": "^3.27.0",
+    "sequelize": "^6.37.8"
+  },
+  "overrides": {
+    "uuid": "^11.1.1"
+  },
+  "engines": {
+    "node": ">=22"
   }
 }
