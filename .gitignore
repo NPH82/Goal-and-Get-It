@@ -1,3 +1,6 @@
 node_modules
 
 config/config.json
+# Firebase service account key (never commit)
+config/firebase/config.json
+*-firebase-adminsdk-*.json
